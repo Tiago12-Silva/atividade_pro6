@@ -14,11 +14,37 @@ export default function App() {
   return (
     <NavigationContainer>
       <Stack.Navigator initialRouteName="Login">
-        <Stack.Screen name="Login" component={LoginScreen} />
-        <Stack.Screen name="CadastroUsuario" component={CadastroUsuarioScreen} />
-        <Stack.Screen name="Lista" component={ListaScreen} />
-        <Stack.Screen name="CadastroContato" component={CadastroContatoScreen} />
-        <Stack.Screen name="EditarContato" component={EditarContatoScreen} />
+
+        <Stack.Screen 
+          name="Login" 
+          component={LoginScreen}
+          options={{ headerShown: false }}
+        />
+
+        <Stack.Screen 
+          name="CadastroUsuario" 
+          component={CadastroUsuarioScreen}
+          options={{ title: "Cadastro" }}
+        />
+
+        <Stack.Screen 
+          name="Lista" 
+          component={ListaScreen}
+          options={{ headerShown: false }}
+        />
+
+        <Stack.Screen 
+          name="CadastroContato" 
+          component={CadastroContatoScreen}
+          options={{ title: "Novo Contato" }}
+        />
+
+        <Stack.Screen 
+          name="EditarContato" 
+          component={EditarContatoScreen}
+          options={{ title: "Editar Contato" }}
+        />
+
       </Stack.Navigator>
     </NavigationContainer>
   );
